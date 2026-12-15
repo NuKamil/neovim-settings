@@ -101,6 +101,10 @@ do
   -- Set to true if you have a Nerd Font installed and selected in the terminal
   vim.g.have_nerd_font = true
 
+  -- Nvim 0.13 opens a built-in directory buffer (no header) on `nvim .`.
+  -- Disable it so netrw handles directories, as before. See `:help dir-disable`
+  vim.g.loaded_nvim_dir_plugin = 1
+
   -- [[ Setting options ]]
   --  See `:help vim.o`
   -- NOTE: You can change these options as you wish!
